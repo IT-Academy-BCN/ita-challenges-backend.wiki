@@ -22,12 +22,6 @@ Proporciona la creació i la gestió dels usuaris de l'aplicació. Algunes de le
 #### `ScoreService`
 Proporciona la gestió de les puntuacions dels usuaris als diferents reptes. Algunes de les seves funcions inclouen el registre i actualització de les puntuacions dels usuaris, la classificació dels usuaris segons les puntuacions en els desafiaments i la gestió dels èxits dels usuaris.
 
-### Esquema E-R
-
-La base de dades del microservei Challenge utilitza un esquema entitat-relació per representar l'estructura de dades del sistema. A continuació, es mostra l'esquema E-R de MongoDB utilitzat per el microservei Challenge:
-
-![](https://user-images.githubusercontent.com/71904337/236169688-7e406a9b-6b7e-439c-ad30-172f78bccc30.JPG)
-
 ### Esquema MongoDB
 
 El projecte Challenge utilitza MongoDB com a base de dades per emmagatzemar les dades del sistema. A continuació, es mostra l'esquema de MongoDB utilitzat:
@@ -36,4 +30,20 @@ El projecte Challenge utilitza MongoDB com a base de dades per emmagatzemar les 
 
 ### File endpoints
 
-Endpoints de ChallengeServices: [endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430568/endpoints.xlsx).
+
+The API contains the following endpoints: 
+
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105201/endpoints.xlsx)
+
+
+You can consult the JSON schemas in/out at:
+
+* [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
+
+* [languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105219/languages.out.txt)
+
+* [solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
+
+* [solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105221/solution.user.txt)
+
+* [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
