@@ -27,14 +27,3 @@ You can consult the JSON schemas in/out at:
 
 
 
-
-
-
-
-## Available languages
-
-- [English](https://github.com/IT-Academy-BCN/ita-challenges-backend/wiki/ENGLISH)
-- [Català](https://github.com/IT-Academy-BCN/ita-challenges-backend/wiki/CATAL%C3%80)
-- [Español](https://github.com/IT-Academy-BCN/ita-challenges-backend/wiki/ESPA%C3%91OL)
-
-
