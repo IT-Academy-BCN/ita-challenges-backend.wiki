@@ -1,3 +1,5 @@
+
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105199/endpoints.xlsx)
 # Welcome to the ita-challenges-backend wiki!
 
 ## Project Challenge
@@ -6,14 +8,23 @@ Project Challenge is an application that allows users to create and participate 
 
 ## API Documentation
 
-The API contains the following endpoints: [endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12000972/endpoints.xlsx).
+The API contains the following endpoints: 
 
-You can consult the JSON schemas at:
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105201/endpoints.xlsx)
 
-- [pagination.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430539/pagination.txt)
-- [challenge.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430536/challenge.txt)
-- [filters-info.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430538/filters-info.txt)
-- [sort-info.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/11430537/sort-info.txt)
+
+You can consult the JSON schemas in/out at:
+
+[data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
+[languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105219/languages.out.txt)
+[solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
+[solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105221/solution.user.txt)
+[solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
+
+
+
+
+
 
 ## Available languages
 
