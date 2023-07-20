@@ -15,15 +15,15 @@ The API contains the following endpoints:
 
 You can consult the JSON schemas in/out at:
 
-[data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
+* [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
 
-[languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105219/languages.out.txt)
+* [languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105219/languages.out.txt)
 
-[solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
+* [solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
 
-[solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105221/solution.user.txt)
+* [solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105221/solution.user.txt)
 
-[solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
+* [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
 
 
 
