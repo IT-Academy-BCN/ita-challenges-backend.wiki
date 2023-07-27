@@ -10,7 +10,8 @@ Project Challenge is an application that allows users to create and participate 
 
 The API contains the following endpoints: 
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105201/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12181018/endpoints.xlsx)
+
 
 
 You can consult the JSON schemas in/out at:
