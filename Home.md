@@ -5,6 +5,8 @@
 
 Project Challenge is an application that allows users to create and participate in online challenges. The application enables users to compete in challenges with different categories, (example categories), and (more options of the application).
 
+Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJO3/Projectes-IT-Academy?type=design&node-id=559-2230&mode=design
+
 ## API Documentation
 
 The API contains the following endpoints: 
