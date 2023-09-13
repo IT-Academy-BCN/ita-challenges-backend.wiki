@@ -1,6 +1,4 @@
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12595019/endpoints.xlsx)
-
 # Welcome to the ita-challenges-backend wiki!
 
 ## Project Challenge
