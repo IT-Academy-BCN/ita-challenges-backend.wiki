@@ -24,8 +24,14 @@ Proporciona la gestión de las puntuaciones de los usuarios en los diferentes de
 
 ### Esquemas MongoDB
 
-El proyecto Challenge utiliza MongoDB como base de datos para almacenar los datos del sistema. A continuación, se muestra el esquema de E-R de MongoDB utilizado para el microservicio Challenge:
+El proyecto Challenge utiliza MongoDB como base de datos para almacenar los datos del sistema. 
+
+A continuación, se muestra el esquema de E-R de MongoDB utilizado para el microservicio Challenge:
 
 ![](https://user-images.githubusercontent.com/1706861/236806697-c7742ce5-68f3-45ac-b0a1-38494f3b7669.png)
+
+Detalle de esquema MongoDB en micro **User**:
+
+![user_solution](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/2fdeb400-727d-4db7-9751-c3268699f056)
 
 
