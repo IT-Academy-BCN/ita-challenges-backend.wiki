@@ -28,3 +28,7 @@ El projecte Challenge utilitza MongoDB com a base de dades per emmagatzemar les 
 
 ![](https://user-images.githubusercontent.com/1706861/236806697-c7742ce5-68f3-45ac-b0a1-38494f3b7669.png)
 
+Detall de l'esquema en microservei **User**:
+
+![user_solution](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/2fdeb400-727d-4db7-9751-c3268699f056)
+
