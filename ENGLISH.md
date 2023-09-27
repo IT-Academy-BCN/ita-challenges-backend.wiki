@@ -31,6 +31,7 @@ The MongoDB schema used for the **Challenge microservice** is:
 ![](https://user-images.githubusercontent.com/1706861/236806697-c7742ce5-68f3-45ac-b0a1-38494f3b7669.png)
 
 The MongoDB schema used for the **User microservice** (detail) is:
+
 ![user_solution](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/2fdeb400-727d-4db7-9751-c3268699f056)
 
 
