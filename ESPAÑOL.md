@@ -9,9 +9,11 @@ La aplicación funciona de la siguiente manera:
 3. (más opciones de la aplicación)
 4. (más opciones de la aplicación)
 
-### Esquema de microservicios
+### Esquema de microservicios (Business Capability Pattern)
 
 La aplicación utiliza una arquitectura de microservicios para facilitar la escalabilidad y el mantenimiento del sistema. A continuación, se muestra el esquema de microservicios utilizado:
+
+![mapping_capabilities_services](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/bc459e76-af28-46ab-a4c7-cb5043c51dc1)
 
 #### `ChallengeService`
 Proporciona la creación y gestión de desafíos en diferentes categorías. Algunas de sus funciones incluyen la creación de nuevos desafíos, la actualización y eliminación de desafíos existentes, la gestión para mostrar los desafíos.
