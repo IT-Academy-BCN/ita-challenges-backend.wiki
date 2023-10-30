@@ -9,9 +9,9 @@ La aplicación funciona de la siguiente manera:
 3. (más opciones de la aplicación)
 4. (más opciones de la aplicación)
 
-### Esquema de microservicios (Business Capability Pattern)
+### Esquema de microservicios 
 
-La aplicación utiliza una arquitectura de microservicios para facilitar la escalabilidad y el mantenimiento del sistema. A continuación, se muestra el esquema de microservicios utilizado:
+La aplicación utiliza una arquitectura de microservicios para facilitar la escalabilidad y el mantenimiento del sistema. A continuación, se muestra el esquema de microservicios utilizado (Business Capability Pattern, see https://microservices.io/patterns/decomposition/decompose-by-business-capability.html):
 
 ![mapping_capabilities_services](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/bc459e76-af28-46ab-a4c7-cb5043c51dc1)
 
