@@ -24,6 +24,14 @@ Proporciona la creación y gestión de los usuarios de la aplicación. Algunas d
 #### `ScoreService`
 Proporciona la gestión de las puntuaciones de los usuarios en los diferentes desafíos. Algunas de sus funciones incluyen el registro y actualización de las puntuaciones de los usuarios, la clasificación de los usuarios según sus puntuaciones en los desafíos y la gestión de los logros de los usuarios.
 
+
+### Service Mesh
+
+![service_mesh](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/be6304fa-5e8b-47e9-acfd-df57e1ba8ec7)
+
+
+
+
 ### Esquemas MongoDB
 
 El proyecto Challenge utiliza MongoDB como base de datos para almacenar los datos del sistema. 
