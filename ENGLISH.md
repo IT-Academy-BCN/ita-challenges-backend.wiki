@@ -9,9 +9,14 @@ The application works as follows:
 3. (más opciones de la aplicación)
 4. (más opciones de la aplicación)
 
-### Microservices schema
+### Microservices schema (Business Capability Pattern)
 
 The application uses a microservices architecture to facilate the scalability and maintenance of the system. The microservices schema used is shown below:
+
+![mapping_capabilities_services](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/bc459e76-af28-46ab-a4c7-cb5043c51dc1)
+
+
+
 
 #### `ChallengeService`
 It provides the creation and management of challenges in different categories. Some of its features include creating new challenges, updating and deleting existing challenges, managing to display challenges.
