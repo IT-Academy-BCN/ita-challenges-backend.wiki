@@ -9,9 +9,13 @@ L'aplicació funciona de la manera següent:
 3. (más opciones de la aplicación)
 4. (más opciones de la aplicación)
 
-### Esquema de microserveis
+### Esquema de microserveis (Business Capability Pattern)
 
 L'aplicació utilitza una arquitectura de microserveis per facilitar l'escalabilitat i el manteniment del sistema. A continuació, es mostra l'esquema de microserveis utilitzat:
+
+![mapping_capabilities_services](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/bc459e76-af28-46ab-a4c7-cb5043c51dc1)
+
+
 
 #### `ChallengeService`
 Proporciona la creació i gestió de desafiaments en diferents categories. Algunes de les seves funcions inclouen la creació de nous desafiaments, l'actualització i l'eliminació de desafiaments existents, la gestió per mostrar els desafiaments.
