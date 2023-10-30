@@ -9,9 +9,9 @@ The application works as follows:
 3. (más opciones de la aplicación)
 4. (más opciones de la aplicación)
 
-### Microservices schema (Business Capability Pattern)
+### Microservices schema
 
-The application uses a microservices architecture to facilate the scalability and maintenance of the system. The microservices schema used is shown below:
+The application uses a microservices architecture to facilate the scalability and maintenance of the system. The microservices schema used is shown below (Business Capability Pattern, see https://microservices.io/patterns/decomposition/decompose-by-business-capability.html):
 
 ![mapping_capabilities_services](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/bc459e76-af28-46ab-a4c7-cb5043c51dc1)
 
