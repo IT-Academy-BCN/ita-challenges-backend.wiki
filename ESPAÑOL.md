@@ -30,7 +30,7 @@ Proporciona la gestión de las puntuaciones de los usuarios en los diferentes de
 Implementación de los servicios:
 
 
-![service_mesh](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/be6304fa-5e8b-47e9-acfd-df57e1ba8ec7)
+![service_mesh](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/f9c0a064-7edb-4981-acba-f6761e46ea8d)
 
 
 
