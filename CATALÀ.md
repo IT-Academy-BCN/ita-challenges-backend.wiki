@@ -26,6 +26,7 @@ Proporciona la creació i la gestió dels usuaris de l'aplicació. Algunes de le
 #### `ScoreService`
 Proporciona la gestió de les puntuacions dels usuaris als diferents reptes. Algunes de les seves funcions inclouen el registre i actualització de les puntuacions dels usuaris, la classificació dels usuaris segons les puntuacions en els desafiaments i la gestió dels èxits dels usuaris.
 
+
 ### Service Mesh Detall
 
 ![service_mesh](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/1706861/be6304fa-5e8b-47e9-acfd-df57e1ba8ec7)
