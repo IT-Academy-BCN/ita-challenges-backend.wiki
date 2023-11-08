@@ -11,24 +11,26 @@ Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJ
 
 The API contains the following endpoints: 
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13205507/endpoints.xlsx)
-
-
-
-
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296010/endpoints.xlsx)
 
 
 You can consult the JSON schemas in/out at:
 
-* [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105218/data-challenge.out.txt)
+* [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
 
-* [languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105219/languages.out.txt)
+* [data-challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296009/data-challenge.out.txt)
 
-* [solution.challenges.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105220/solution.challenges.txt)
+* [languages.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296011/languages.out.txt)
 
-* [solution.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13205509/solution.user.txt)
+* [solution.challenge.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296012/solution.challenge.in.txt)
 
-* [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/12105222/solutions.user.txt)
+* [solution.challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296013/solution.challenge.out.txt)
 
+* [solution.challenges.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296014/solution.challenges.out.txt)
 
+* [solution.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296015/solution.user.in.txt)
+
+* [solution.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296016/solution.user.out.txt)
+
+* [solutions.user.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296017/solutions.user.txt)
 
