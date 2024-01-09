@@ -13,8 +13,7 @@ Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJ
 
 The API contains the following endpoints: 
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13727616/endpoints.xlsx)
-
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13872952/endpoints.xlsx)
 
 
 
