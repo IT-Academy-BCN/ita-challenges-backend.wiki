@@ -13,7 +13,9 @@ Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJ
 
 The API contains the following endpoints: 
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14009461/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010589/endpoints.xlsx)
+
+
 
 
 
@@ -39,7 +41,7 @@ You can consult the JSON schemas in/out at:
 
 * [solution.challenges.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296014/solution.challenges.out.txt)
 
-* [solution.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13886823/solution.user.in.txt)
+* [solution.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010602/solution.user.in.txt)
 
 * [solution.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296016/solution.user.out.txt)
 
@@ -50,6 +52,11 @@ You can consult the JSON schemas in/out at:
 * [score.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13306190/score.out.txt)
 
 * [statistics.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13949150/statistics.user.out.txt)
+
+* [bookmark.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010605/bookmark.user.in.txt)
+
+* [bookmark.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010606/bookmark.user.out.txt)
+
 
 
 
