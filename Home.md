@@ -13,7 +13,8 @@ Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJ
 
 The API contains the following endpoints: 
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095543/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095758/endpoints.xlsx)
+
 
 
 
@@ -48,6 +49,9 @@ You can consult the JSON schemas in/out at:
 * [bookmark.user.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010605/bookmark.user.in.txt)
 
 * [bookmark.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010606/bookmark.user.out.txt)
+
+* [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095763/bookmarks.out.txt)
+
 
 
 
