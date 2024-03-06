@@ -52,7 +52,7 @@ You can consult the JSON schemas in/out at:
 
 * [bookmark.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14010606/bookmark.user.out.txt)
 
-* [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095763/bookmarks.out.txt)
+* [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14507284/bookmarks.out.txt)
 
 * [version.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14493903/version.out.txt)
 
