@@ -5,13 +5,13 @@
 
 ## Project Challenge
 
-...
+[       Explicación funcional 
+	- Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJO3/Projectes-IT-Academy?type=design&node-id=559-2230&mode=design]
 
-#### Estructura
+
+#### Estructura del proyecto
 
 - Descomposición funcional
-	- Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJO3/Projectes-IT-Academy?type=design&node-id=559-2230&mode=design
-	- Mecanismo SSO
 
 - Definición de la arquitectura de microservicios. 
 		[ 
