@@ -51,7 +51,7 @@
 
 		- Definición de cada microservicio
           - **Challenge**:
-          - **User**:
+          - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones.
           - **Document**: Este microservicio se usa para conectarse a la documentación de cada uno de los restantes microservicios.
 			implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
           - **Auth**:
