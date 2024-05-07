@@ -53,7 +53,7 @@
           - Challenge:
           - User:
           - Document: Este microservicio se usa para conectarse a la documentación de cada uno de los restantes microservicios.
-			implementa el patrón _Circuit Breaker Pattern_ para tolerancia a fallos en dichas conexiones. https://microservices.io/patterns/reliability/circuit-breaker.html
+			implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
           - Auth:
           - Score:
             Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
