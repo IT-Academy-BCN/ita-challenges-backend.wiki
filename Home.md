@@ -59,10 +59,8 @@
             Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
           - API Gateway (see http://microservices.io/patterns/apigateway.html)
 
-***
 
-
-		- Definición de Colaboración entre Microservicios
+	- Definición de Colaboración entre Microservicios
 		[
 			The connectors between services are implemented using interprocess communication mechanisms such as REST APIs and asynchronous messaging.
 			Aproximación técnica (ZeroMQ	)
