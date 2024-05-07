@@ -52,7 +52,8 @@
 		- Definición de cada microservicio
           - Challenge:
           - User:
-          - Document: - OJO a micro Document (implementa Circuit Breaker Pattern para tolerancia a fallos)
+          - Document:Este microservicio se usa para conectarse a la documentacion de cada uno de los restantes microservicios.
+			implementa el patrón Circuit Breaker Pattern para tolerancia a fallos en dichas conexiones. https://microservices.io/patterns/reliability/circuit-breaker.html
           - Auth:
           - Score:
             Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
