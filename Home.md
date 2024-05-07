@@ -50,10 +50,15 @@
 		]
 
 		- Definición de cada microservicio
-			...
-			- API Gateway (see http://microservices.io/patterns/apigateway.html)
-			- OJO a micro Document (implementa Circuit Breaker Pattern para tolerancia a fallos)
-			- ... etc
+          - Challenge:
+          - User:
+          - Document: - OJO a micro Document (implementa Circuit Breaker Pattern para tolerancia a fallos)
+          - Auth:
+          - Score:
+            Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
+          - API Gateway (see http://microservices.io/patterns/apigateway.html)
+
+***
 
 
 		- Definición de Colaboración entre Microservicios
