@@ -61,6 +61,11 @@
 
 
 	- Definición de Colaboración entre Microservicios
+
+En nuestra aplicación, utilizamos ZeroMQ, una biblioteca de mensajería de alto rendimiento, diseñada para ser utilizada en sistemas distribuidos. Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, lo que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. ZeroMQ soporta varios modelos de transporte, incluyendo TCP, IPC y multicast, lo que facilita la configuración de la comunicación entre microservicios independientemente de su ubicación. Además, ZeroMQ proporciona una serie de características que son esenciales en un entorno de microservicios, como la tolerancia a fallos, la capacidad de manejar grandes volúmenes de tráfico y la posibilidad de establecer patrones de mensajería complejos, como solicitudes de respuesta, publicación-suscripción y push-pull. En nuestra aplicación, implementamos patrones de mensajería REQ-REP entre servidores y clientes, cada mensaje es implementado por un único patrón REQ-REP y actualmente utilizamos 3 servidores y 3 clientes para llevar a cabo estas solicitudes.
+
+![ZMQ diagram](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/de44def7-de39-4960-9500-68fbded3dd2f)
+
 		[
 			The connectors between services are implemented using interprocess communication mechanisms such as REST APIs and asynchronous messaging.
 			Aproximación técnica (ZeroMQ	)
