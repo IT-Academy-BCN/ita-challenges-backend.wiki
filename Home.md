@@ -54,7 +54,7 @@
           - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
           - **Document**: Este microservicio se usa para conectarse a la documentación de cada uno de los restantes microservicios.
 			implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
-          - **Auth**:
+          - **Auth**: Este microservicio recibe el token de autenticación desde la API Gateway y nos comunica si es o no válido, lo que nos permitirá tener acceso o no a la aplicación.
           - **Score**:
             Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
           - **API Gateway** (see http://microservices.io/patterns/apigateway.html)
