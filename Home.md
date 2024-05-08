@@ -43,7 +43,7 @@
 		- **Repository**: Corresponde a la capa de adaptadores secundarios o de salida en la arquitectura hexagonal. Esta capa se encarga de la persistencia de datos y cualquier otra operación de salida.
 
 		Implementación de arquitectura hexagonal:
-			REST API adapter. INvoca lógica de negocio
+			REST API adapter. Invoca lógica de negocio
 			Database Adapter. An outbound adapter that’s invoked by the business logic to access the database
 			Domain Event Publishing Adapter. An outbound adapter that publishes events to a message broker
 
