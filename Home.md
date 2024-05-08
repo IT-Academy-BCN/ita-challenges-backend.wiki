@@ -12,6 +12,8 @@
 #### Estructura del proyecto
 
 - Descomposición funcional
+
+
 Se basa en realizar un análisis de las funciones del sistema y los datos necesarios. Cuando tenemos este análisis hecho nos permitirá dividir la tarea principal en subtareas mas pequeñas que se puedan resolver de forma autónoma e independiente unas de otras. Lo que conseguiremos es que la interacción con otros módulos se mínima y tener un programa escalable.
 
 
