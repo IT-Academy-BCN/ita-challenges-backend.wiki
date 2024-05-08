@@ -50,7 +50,7 @@
 		]
 
 		- Definición de cada microservicio
-          - **Challenge**:
+          - **Challenge**: Este microservicio se encarga de suministrar la información relativa de los desafíos. Nos permite escoger el desafío con el que queremos interactuar. El microservicio se comunicará con Score que es quien nos otorgará la puntuación.
           - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
           - **Document**: Este microservicio se usa para conectarse a la documentación de cada uno de los restantes microservicios.
 			implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
