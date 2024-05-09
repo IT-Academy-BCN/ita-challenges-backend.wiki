@@ -64,8 +64,7 @@ En nuestra aplicación, utilizamos [_ZeroMQ_](https://zguide.zeromq.org/docs/cha
 
 En nuestra aplicación, implementamos patrones de mensajería REQ-REP, actualmente utilizamos 3 servidores y 3 clientes para llevar a cabo estas solicitudes.
 
-<div style="text-align: center;">
-	
+<div style="text-align: center;">	
 ![ZMQ diagram](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/de44def7-de39-4960-9500-68fbded3dd2f)
 
 </div>
