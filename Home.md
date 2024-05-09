@@ -17,13 +17,17 @@ Explicación funcional
 
 Se basa en realizar un análisis de las funciones del sistema y los datos necesarios. Cuando tenemos este análisis hecho nos permitirá dividir la tarea principal en subtareas mas pequeñas que se puedan resolver de forma autónoma e independiente unas de otras. Lo que conseguiremos es que la interacción con otros módulos se mínima y tener un programa escalable.
 
-- Definición de la arquitectura de microservicios. ¿Por qué de microservicios y no hexagonal?
+- Estructura de Microservicios:
+
+Es una arquitectura de software en la que dividimos la aplicación en diferentes servicios independientes, cada uno con una función o tarea específica de negocio.
+
+- ¿Por qué de microservicios y no hexagonal?
 
 1. **Escalabilidad**. Diferentes partes de tu aplicación necesitarán escalar a diferentes ritmos. Cada microservicio puede escalar de forma independiente, lo que permite un uso más eficiente de los recursos.
 2. **Desacoplamiento**: Los microservicios son inherentemente desacoplados y permiten que los equipos de desarrollo trabajen en diferentes servicios de forma independiente. Esto puede acelerar el desarrollo y facilitar la implementación de nuevas características.
 3. **Diversidad tecnológica**: Queremos usar diferentes tecnologías (lenguajes de programación, bases de datos, etc.) para diferentes partes de la aplicación, y los microservicios pueden facilitar esto.
 4. **Resiliencia**: En una arquitectura de microservicios, si un servicio falla, los otros pueden seguir funcionando. Esto puede mejorar la resiliencia.
-		
+
 #### Identificación de las Operaciones del Sistema
 
 - Definición de Servicios necesarios (Business Capability Pattern, see Business Capability Pattern, see https://microservices.io/patterns/decomposition/decompose-by-business-capability.html)
@@ -49,7 +53,7 @@ REST API adapter. Invoca lógica de negocio
 Database Adapter. An outbound adapter that’s invoked by the business logic to access the database
 Domain Event Publishing Adapter. An outbound adapter that publishes events to a message broker
 
-#### Definición de los microservicios
+#### Definición de los microservicios de ITA-Challenges
 - **Challenge**: Este microservicio se encarga de suministrar la información relativa de los desafíos. Nos permite escoger el desafío con el que queremos interactuar. El microservicio se comunicará con Score que es quien nos otorgará la puntuación.
 - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
 - **Document**: Este microservicio se usa para conectarse a la documentación de cada uno de los restantes microservicios. implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
