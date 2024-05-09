@@ -31,7 +31,9 @@ Es una arquitectura de software en la que dividimos la aplicación en diferentes
 #### Identificación de las Operaciones del Sistema
 
 - Definición de Servicios necesarios
-![Sercvicios necesarios drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b71e20a7-8fd2-4d40-af0b-a0ec0149e1eb)
+
+![Servicios necesarios drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/77950c81-beac-4268-94bd-c67b661a7f8d)
+
 
 		
 - ¿Qué es un servicio?
