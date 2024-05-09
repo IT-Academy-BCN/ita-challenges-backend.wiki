@@ -5,6 +5,8 @@
 
 ## Project Challenge
 
+ITA-Challenges es un proyecto web de retos de programación impulsado por IT-Academy, creado a partir del trabajo de estudiantes del curso de Java y Angular que, de forma optativa, han querido participar. 
+
 [       Explicación funcional 
 	- Frontend Design are available at https://www.figma.com/file/ScWpDKxEB3wEGbztXMSJO3/Projectes-IT-Academy?type=design&node-id=559-2230&mode=design]
 
