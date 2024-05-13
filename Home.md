@@ -62,7 +62,7 @@ Domain Event Publishing Adapter. An outbound adapter that publishes events to a 
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
 
-![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/5761ce0c-da0e-431e-a77a-f5e7634f80ef)
+![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/ad7b9814-4b10-41f6-a82f-302afaac26e0)
 
 #### Definición de Colaboración entre Microservicios
 
