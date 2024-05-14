@@ -90,8 +90,8 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
 
 <br>
 <br>
----
 
+---
 #### 5. Definición de Colaboración entre Microservicios
 
 En nuestra aplicación, utilizamos [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/), una biblioteca de mensajería de alto rendimiento, diseñada para ser utilizada en sistemas distribuidos. Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, lo que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. ZeroMQ soporta varios modelos de transporte, incluyendo TCP, IPC y multicast, lo que facilita la configuración de la comunicación entre microservicios independientemente de su ubicación. Además, ZeroMQ proporciona una serie de características que son esenciales en un entorno de microservicios, como la tolerancia a fallos, la capacidad de manejar grandes volúmenes de tráfico y la posibilidad de establecer patrones de mensajería complejos, como solicitudes de respuesta, publicación-suscripción y push-pull. 
