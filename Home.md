@@ -11,6 +11,8 @@ https://www.figma.com/file/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?type=desi
 
 ### Estructura del proyecto
 
+---
+
 #### 1. Descomposición funcional
 
 Se basa en realizar un análisis de las funciones del sistema y los datos necesarios. Cuando tenemos este análisis hecho nos permitirá dividir la tarea principal en subtareas mas pequeñas que se puedan resolver de forma autónoma e independiente unas de otras. Lo que conseguiremos es que la interacción con otros módulos se mínima y tener un programa escalable.
@@ -47,6 +49,7 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
 
      - **Resiliencia**: En una arquitectura de microservicios, si un servicio falla, los otros pueden seguir funcionando. Esto puede mejorar la resiliencia.
 
+---
 
 #### 3. Arquitectura interna de los microservicios.
 
@@ -63,6 +66,8 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
      - **Service**: Corresponde a la capa de aplicación en la arquitectura hexagonal. Esta capa se encarga de la lógica de negocio y coordina las operaciones entre la capa de entrada (Controller) y la capa de salida (Repository).
      - **Repository**: Corresponde a la capa de adaptadores secundarios o de salida en la arquitectura hexagonal. Esta capa se encarga de la persistencia de datos y cualquier otra operación de salida.
 
+---
+
 #### 4. Definición de los microservicios de ITA-Challenges
 - **Challenge**: Este microservicio se encarga de suministrar la información relativa de los desafíos. Nos permite escoger el desafío con el que queremos interactuar. El microservicio se comunicará con Score que es quien nos otorgará la puntuación.
 - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
@@ -73,6 +78,8 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
 
 
 ![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/1ab4eec1-8395-4279-a1aa-f8acece8753f)
+
+---
 
 #### 5. Definición de Colaboración entre Microservicios
 
@@ -85,6 +92,8 @@ En nuestra aplicación, implementamos patrones de mensajería REQ-REP, actualmen
 ![ZMQ diagram](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/de44def7-de39-4960-9500-68fbded3dd2f)
 
 </div>
+
+---
 
 La API contiene los siguientes endpoints:
 
