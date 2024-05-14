@@ -33,8 +33,13 @@ Un servicio es un componente de software independiente y desplegable por sí mis
 - ¿Qué tipo de operaciones ejecuta?
 Hay dos tipos de operaciones: comandos y consultas (queries).
   
+<p align="center">
+  <img src="
+![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/915d22b9-8662-4513-8d2b-0958491c4b4e)
+">
+</p>
 
-![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
+
 
 
 - Arquitectura de Microservicios: Es una arquitectura de software en la que dividimos la aplicación en diferentes servicios independientes, cada uno con una función o tarea específica de negocio.
