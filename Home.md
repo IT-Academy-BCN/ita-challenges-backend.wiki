@@ -15,6 +15,11 @@ https://www.figma.com/file/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?type=desi
 
 Se basa en realizar un análisis de las funciones del sistema y los datos necesarios. Cuando tenemos este análisis hecho nos permitirá dividir la tarea principal en subtareas mas pequeñas que se puedan resolver de forma autónoma e independiente unas de otras. Lo que conseguiremos es que la interacción con otros módulos se mínima y tener un programa escalable.
 
+A grandes rasgos, el aplicativo debe ser capaz de:
+- Mantener un repositorio de retos
+- Permitir a usuarios/as registrar soluciones a dichos retos
+- Validar las soluciones aportadas
+
 - Estructura de Microservicios:
 
 Es una arquitectura de software en la que dividimos la aplicación en diferentes servicios independientes, cada uno con una función o tarea específica de negocio.
@@ -27,7 +32,7 @@ Es una arquitectura de software en la que dividimos la aplicación en diferentes
 Un servicio es un componente de software independiente y desplegable por sí mismo que implementa alguna funcionalidad útil.
 
 - ¿Qué tipo de operaciones ejecuta?
-There are two types of operations: commands and queries.
+Hay dos tipos de operaciones: comandos y consultas (queries).
 
 ![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
 
@@ -57,9 +62,12 @@ Al utilizar Spring Boot, esto se refleja de la siguiente manera:
 - **Repository**: Corresponde a la capa de adaptadores secundarios o de salida en la arquitectura hexagonal. Esta capa se encarga de la persistencia de datos y cualquier otra operación de salida.
 
 Implementación de arquitectura hexagonal:
+
 REST API adapter. Invoca lógica de negocio
-Database Adapter. An outbound adapter that’s invoked by the business logic to access the database
-Domain Event Publishing Adapter. An outbound adapter that publishes events to a message broker
+
+Database Adapter. Un adaptador invocado por la lógica de negocio para acceder a la base de datos.
+
+Domain Event Publishing Adapter. Un adaptador que publica eventos a un gestor de mensajes
 
 #### Definición de los microservicios de ITA-Challenges
 - **Challenge**: Este microservicio se encarga de suministrar la información relativa de los desafíos. Nos permite escoger el desafío con el que queremos interactuar. El microservicio se comunicará con Score que es quien nos otorgará la puntuación.
@@ -124,13 +132,3 @@ Los schemas JSON de entrada y salida se pueden consultar en:
 * [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14507284/bookmarks.out.txt)
 
 * [version.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14493903/version.out.txt)
-]
-
-
-
-
-
-
-
-
-
