@@ -1,5 +1,5 @@
 
-<h1 style="color:red;"># ITA-Challenges Backend Wiki</h1>
+# ITA-Challenges Backend Wiki
 
 ## Project Challenge
 
