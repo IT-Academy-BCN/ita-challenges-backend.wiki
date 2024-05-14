@@ -83,9 +83,13 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
 
+<br>
+<br>
 
 ![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/1ab4eec1-8395-4279-a1aa-f8acece8753f)
 
+<br>
+<br>
 ---
 
 #### 5. Definición de Colaboración entre Microservicios
