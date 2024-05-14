@@ -30,6 +30,8 @@ Un servicio es un componente de software independiente y desplegable por sí mis
 Hay dos tipos de operaciones: comandos y consultas (queries).  
 
 
+
+
 ![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
 
 
