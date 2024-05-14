@@ -18,31 +18,33 @@ Se basa en realizar un análisis de las funciones del sistema y los datos necesa
 
 Es una arquitectura de software en la que dividimos la aplicación en diferentes servicios independientes, cada uno con una función o tarea específica de negocio.
 
-- ¿Por qué de microservicios y no hexagonal?
+#### Identificación de las Operaciones del Sistema
+
+2.  Definición de Servicios necesarios
+	
+- ¿Qué es un servicio?
+A service is a standalone, independently deployable software component that implements some useful functionality.
+
+- ¿Qué tipo de operaciones ejecuta?
+There are two types of operations: commands and queries.
+
+![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
+
+
+3. ¿Por qué de microservicios y no hexagonal?
 
 1. **Escalabilidad**. Diferentes partes de tu aplicación necesitarán escalar a diferentes ritmos. Cada microservicio puede escalar de forma independiente, lo que permite un uso más eficiente de los recursos.
 2. **Desacoplamiento**: Los microservicios son inherentemente desacoplados y permiten que los equipos de desarrollo trabajen en diferentes servicios de forma independiente. Esto puede acelerar el desarrollo y facilitar la implementación de nuevas características.
 3. **Diversidad tecnológica**: Queremos usar diferentes tecnologías (lenguajes de programación, bases de datos, etc.) para diferentes partes de la aplicación, y los microservicios pueden facilitar esto.
 4. **Resiliencia**: En una arquitectura de microservicios, si un servicio falla, los otros pueden seguir funcionando. Esto puede mejorar la resiliencia.
 
-#### Identificación de las Operaciones del Sistema
-
-- Definición de Servicios necesarios
-
-![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
 
 
-		
-- ¿Qué es un servicio?
-A service is a standalone, independently deployable software component that implements some useful functionality.
-- ¿Qué tipo de operaciones ejecuta?
-There are two types of operations: commands and queries.
-
-- Arquitectura de los microservicios.
+4. Arquitectura de los microservicios.
 		Hexagonal: divide su lógica interna en tres capas principales: dominio, aplicación e infraestructura.
-1. **Capa de Dominio**: Esta es la capa más interna y contiene la lógica de negocio y las entidades del dominio. No tiene dependencias hacia el exterior.
-2. **Capa de Aplicación**: Esta capa orquesta el flujo de la aplicación y coordina el uso de la capa de dominio y la capa de infraestructura. Esta capa es la que se comunica con la capa de dominio y la capa de infraestructura.
-3. **Capa de Infraestructura**: Esta es la capa más externa y se encarga de todas las operaciones de entrada y salida, como la persistencia de datos, la comunicación con otros sistemas, la interfaz de usuario, etc.
+**Capa de Dominio**: Esta es la capa más interna y contiene la lógica de negocio y las entidades del dominio. No tiene dependencias hacia el exterior.
+**Capa de Aplicación**: Esta capa orquesta el flujo de la aplicación y coordina el uso de la capa de dominio y la capa de infraestructura. Esta capa es la que se comunica con la capa de dominio y la capa de infraestructura.
+**Capa de Infraestructura**: Esta es la capa más externa y se encarga de todas las operaciones de entrada y salida, como la persistencia de datos, la comunicación con otros sistemas, la interfaz de usuario, etc.
 
 Al utilizar Spring Boot, esto se refleja de la siguiente manera:
 - **Controller**: Corresponde a la capa de adaptadores primarios o de entrada en la arquitectura hexagonal. Esta capa se encarga de manejar las solicitudes entrantes y pasarlas a la capa de servicios.
