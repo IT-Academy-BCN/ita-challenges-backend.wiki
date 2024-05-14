@@ -11,7 +11,7 @@ https://www.figma.com/file/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?type=desi
 
 ### Estructura del proyecto
 
------
+---
 
 #### 1. Descomposición funcional
 
