@@ -23,7 +23,7 @@ Es una arquitectura de software en la que dividimos la aplicación en diferentes
 2.  Definición de Servicios necesarios
 	
 - ¿Qué es un servicio?
-A service is a standalone, independently deployable software component that implements some useful functionality.
+Un servicio es un componente de software independiente y desplegable por sí mismo que implementa alguna funcionalidad útil.
 
 - ¿Qué tipo de operaciones ejecuta?
 There are two types of operations: commands and queries.
@@ -45,7 +45,9 @@ There are two types of operations: commands and queries.
 4. Arquitectura de los microservicios.
 		Hexagonal: divide su lógica interna en tres capas principales: dominio, aplicación e infraestructura.
 **Capa de Dominio**: Esta es la capa más interna y contiene la lógica de negocio y las entidades del dominio. No tiene dependencias hacia el exterior.
+
 **Capa de Aplicación**: Esta capa orquesta el flujo de la aplicación y coordina el uso de la capa de dominio y la capa de infraestructura. Esta capa es la que se comunica con la capa de dominio y la capa de infraestructura.
+
 **Capa de Infraestructura**: Esta es la capa más externa y se encarga de todas las operaciones de entrada y salida, como la persistencia de datos, la comunicación con otros sistemas, la interfaz de usuario, etc.
 
 Al utilizar Spring Boot, esto se refleja de la siguiente manera:
