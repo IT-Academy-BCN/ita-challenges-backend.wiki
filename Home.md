@@ -29,7 +29,7 @@ Es una arquitectura de software en la que dividimos la aplicación en diferentes
 
 - Definición de Servicios necesarios
 
-![Servicios necesarios drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/77950c81-beac-4268-94bd-c67b661a7f8d)
+![Necessary Services drawio](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f)
 
 
 		
