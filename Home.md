@@ -34,8 +34,11 @@ There are two types of operations: commands and queries.
 3. ¿Por qué de microservicios y no hexagonal?
 
  **Escalabilidad**. Diferentes partes de tu aplicación necesitarán escalar a diferentes ritmos. Cada microservicio puede escalar de forma independiente, lo que permite un uso más eficiente de los recursos.
+
  **Desacoplamiento**: Los microservicios son inherentemente desacoplados y permiten que los equipos de desarrollo trabajen en diferentes servicios de forma independiente. Esto puede acelerar el desarrollo y facilitar la implementación de nuevas características.
+
  **Diversidad tecnológica**: Queremos usar diferentes tecnologías (lenguajes de programación, bases de datos, etc.) para diferentes partes de la aplicación, y los microservicios pueden facilitar esto.
+
  **Resiliencia**: En una arquitectura de microservicios, si un servicio falla, los otros pueden seguir funcionando. Esto puede mejorar la resiliencia.
 
 
