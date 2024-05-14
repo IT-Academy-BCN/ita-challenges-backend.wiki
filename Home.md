@@ -69,7 +69,6 @@ Hay dos tipos de operaciones: comandos y consultas (queries).
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
 
 
-
 ![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/1ab4eec1-8395-4279-a1aa-f8acece8753f)
 
 #### 5. Definición de Colaboración entre Microservicios
