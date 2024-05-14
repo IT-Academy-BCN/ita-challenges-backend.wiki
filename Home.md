@@ -105,6 +105,7 @@ En nuestra aplicación, implementamos patrones de mensajería REQ-REP, actualmen
 
 <br>
 <br>
+
 ---
 
 La API contiene los siguientes endpoints:
