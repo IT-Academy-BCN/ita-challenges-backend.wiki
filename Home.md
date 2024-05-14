@@ -1,4 +1,4 @@
-<span style="color:blue"># ITA-Challenges Backend Wiki</span>
+# ITA-Challenges Backend Wiki
 
 ## Project Challenge
 
