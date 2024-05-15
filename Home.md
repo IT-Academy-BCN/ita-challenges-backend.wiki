@@ -93,7 +93,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 <br>
 <br>
 
-![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/f51366c2-b10a-47a2-a77f-47a0ad3a1629)
+![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/19424993-3f97-4ccd-b276-42adc448ce5a)
 
 #### 5. Definición de Colaboración entre Microservicios
 
