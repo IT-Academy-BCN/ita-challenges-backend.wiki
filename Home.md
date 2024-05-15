@@ -45,7 +45,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 <br>
 
 
-- **_¿Qué arquitectura utilizar? _**
+- **_¿Qué arquitectura utilizar?_**
 
      - Arquitectura de Microservicios (alto nivel): se divide el software en servicios específicos e independientes en sus funciones y tareas
   
