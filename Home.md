@@ -16,11 +16,13 @@ A fin de implementar soporte técnico a los requerimientos funcionales, se sigui
 
 #### 1. Descomposición funcional
 
-El aplicativo es capaz de:
-- Registrar usuarios
-- Mantener un repositorio de retos
+El aplicativo debería ser capaz de:
+- Mantener un repositorio de retos con información que capacite al usuario para resolverlos
 - Permitir a usuarios/as registrar soluciones a dichos retos
 - Validar las soluciones aportadas
+- Registrar usuarios y facilitarle mecanimos de tracking de su progreso
+
+
 
 
 #### 2. Definición de Servicios necesarios
