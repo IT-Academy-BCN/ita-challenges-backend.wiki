@@ -61,11 +61,10 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
      - **Resiliencia**: Si un servicio falla permite que el resto de servicios continuen operando sin interrupción. 
 
----
 
 #### 3. Arquitectura interna de los microservicios.
 
-- Arquitectura Hexagonal: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
+- Hexagonal: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
 
      - **Capa de Dominio**: Es la capa más interna, contiene la lógica de negocio y las entidades del dominio. Sin dependencias hacia el exterior.
 
@@ -73,8 +72,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
      - **Capa de Infraestructura**: Es la capa más externa y se encarga de todas las operaciones de entrada y salida (persistencia de datos, comunicación con otros sistemas, interfaz de usuario, etc).
 
-- Uso de Spring Boot: 
-
+- Spring Boot y Arquitectura Hexagonal: 
 
 Controller: Capa de adaptadores primarios o de entrada en la arquitectura hexagonal. Se gestionan las solicitudes entrantes y las pasa a la capa de servicios para su procesamiento.
 
@@ -83,9 +81,8 @@ Service: Capa de aplicación en la arquitectura hexagonal. Se encarga de la lóg
 Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexagonal. Se responsabiliza de la persistencia de datos y cualquier otra operación de salida del sistema.
 
 
----
-
 #### 4. Definición de los microservicios de ITA-Challenges
+
 - **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien otorgará la puntuación.
 - **User**: Permite asignar desafíos favoritos y soluciones nuevas.
 - **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa Circuit Breaker Pattern [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
@@ -98,8 +95,6 @@ Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexag
 
 ![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/f51366c2-b10a-47a2-a77f-47a0ad3a1629)
 
-
----
 #### 5. Definición de Colaboración entre Microservicios
 
 Se utiliza [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/). Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. 
