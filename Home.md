@@ -7,10 +7,6 @@
 ITA-Challenges es un software para estudiantes de retos de programación impulsado por la IT Academy. Creado por desarrolladores Java formados en dicha entidad. 
 
 
-Diseño Frontend disponible en:
-https://www.figma.com/file/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?type=design&node-id=0%3A1&mode=design&t=eLUYDcaXfhlfdE2X-1
-
-
 ### Estructura del proyecto
 
 ---
