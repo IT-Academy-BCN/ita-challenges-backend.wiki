@@ -45,10 +45,13 @@ Dos tipos de operaciones: comandos y consultas (queries).
 <br>
 
 
-- Arquitectura de Microservicios: 
-Se divide el software en servicios específicos e independientes en sus funciones y tareas
+- ¿Qué arquitectura utilizar? 
 
-- ¿Por qué de microservicios y no hexagonal?
+     - Arquitectura de Microservicios (alto nivel): se divide el software en servicios específicos e independientes en sus funciones y tareas
+  
+     - Arquitectura Hexagonal, implementada dentro de cada microservicio
+
+- ¿Por qué de arquitectura de microservicios? Dado el escenario técnico del proyecto, se observan algunas ventajas importantes:
 
      - **Escalabilidad**: Cada microservicio puede escalar de forma independiente por lo que se optimizan los servicios. 
 
