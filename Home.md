@@ -85,7 +85,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 - **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien otorgará la puntuación.
 - **User**: Permite asignar desafíos favoritos y soluciones nuevas.
-- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa Circuit Breaker Pattern [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
+- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
 - **Auth**: Recibe el token de autenticación desde la API Gateway y comunica si es o no válido. El resto de funcionalidades relacionadas con la autenticación se gestionan con un SSO (Single Sign On).
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
