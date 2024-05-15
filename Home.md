@@ -95,6 +95,9 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 ![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/19424993-3f97-4ccd-b276-42adc448ce5a)
 
+<br>
+<br>
+
 #### 5. Definición de Colaboración entre Microservicios
 
 Para abordar este punto clave, se decidió utilizar [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/) por su facilidad de uso. Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. 
