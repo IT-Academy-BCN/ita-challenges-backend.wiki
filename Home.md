@@ -1,4 +1,5 @@
 
+
 # ITA-Challenges Backend Wiki
 
 ## Project Challenge
@@ -94,7 +95,7 @@ Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexag
 <br>
 <br>
 
-![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/1ab4eec1-8395-4279-a1aa-f8acece8753f)
+![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/f51366c2-b10a-47a2-a77f-47a0ad3a1629)
 
 
 ---
