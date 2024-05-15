@@ -51,7 +51,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
   
      - Arquitectura Hexagonal, implementada dentro de cada microservicio
 
-- ¿Por qué de arquitectura de microservicios? Dado el escenario técnico del proyecto, se observan algunas ventajas importantes:
+- ¿Por qué arquitectura de microservicios? Dado el escenario técnico del proyecto, se observan algunas ventajas importantes:
 
      - **Escalabilidad**: Cada microservicio puede escalar de forma independiente por lo que se optimizan los servicios. 
 
