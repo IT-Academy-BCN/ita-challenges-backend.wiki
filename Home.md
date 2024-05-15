@@ -93,7 +93,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 <br>
 <br>
 
-![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/49f04079-f1b5-4472-93d4-90643bc3e06f)
+![DiagramaBackend](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/fd50a324-8b10-40e4-abe5-142083e7fadb)
 
 <br>
 <br>
