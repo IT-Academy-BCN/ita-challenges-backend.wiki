@@ -27,11 +27,11 @@ El aplicativo debería ser capaz de:
 
 #### 2. Definición de Servicios necesarios
 	
-- ¿Qué es un servicio?
+- **_¿Qué es un servicio?_**
 
 Es el componente de software independiente y desplegable por sí mismo que implementa alguna funcionalidad útil.
 
-- ¿Qué tipo de operaciones ejecuta?
+- **_¿Qué tipo de operaciones ejecuta?_**
 Dos tipos de operaciones: comandos y consultas (queries).
   
 <br>
