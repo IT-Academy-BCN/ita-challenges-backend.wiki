@@ -22,7 +22,6 @@ El aplicativo es capaz de:
 - Permitir a usuarios/as registrar soluciones a dichos retos
 - Validar las soluciones aportadas
 
----
 
 #### 2. Definición de Servicios necesarios
 	
