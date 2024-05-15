@@ -17,7 +17,7 @@ https://www.figma.com/file/DynJHHUlOiqx3F5h9dtvAW/Projectes-IT-Academy?type=desi
 
 #### 1. Descomposición funcional
 
-Se han analizado las funciones y datos necesarios para el desarrollo del sistema. Una vez dividida la tarea principal en subtareas autónomas e independientes unas de otras.  La interacción entre modulos es mínima por lo que el software es escalable.
+Se han analizado las funciones y datos necesarios para el desarrollo del sistema. Una vez dividida la tarea principal en subtareas autónomas e independientes unas de otras, la interacción entre modulos es mínima por lo que el software es escalable.
 
 El aplicativo es capaz de:
 - Registrar usuarios
@@ -70,7 +70,7 @@ Se divide el software en servicios específicos e independientes en sus funcione
 
      - **Capa de Aplicación**: Orquesta el flujo de la aplicación y coordina el uso de la capa de dominio y la capa de infraestructura. Ésta se comunica con la capa de dominio y la capa de infraestructura.
 
-     - **Capa de Infraestructura**: Es la capa más externa y se encarga de todas las operaciones de entrada y salida (persistencia de datos, comunicación con otros sistemas, interfaz de usuario, etc.
+     - **Capa de Infraestructura**: Es la capa más externa y se encarga de todas las operaciones de entrada y salida (persistencia de datos, comunicación con otros sistemas, interfaz de usuario, etc).
 
 - Uso de Spring Boot: 
 
@@ -79,15 +79,15 @@ Controller: Capa de adaptadores primarios o de entrada en la arquitectura hexago
 
 Service: Capa de aplicación en la arquitectura hexagonal. Se encarga de la lógica de negocio y coordina las operaciones entre la capa de entrada (Controller) y la capa de salida (Repository).
 
-Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexagonal.Se responsabiliza de la persistencia de datos y cualquier otra operación de salida del sistema.
+Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexagonal. Se responsabiliza de la persistencia de datos y cualquier otra operación de salida del sistema.
 
 
 ---
 
 #### 4. Definición de los microservicios de ITA-Challenges
-- **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien nos otorgará la puntuación.
+- **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien otorgará la puntuación.
 - **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
-- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
+- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
 - **Auth**: Recibe el token de autenticación desde la API Gateway y comunica si es o no válido. El resto de funcionalidades relacionadas con la autenticación se gestionan con un SSO (Single Sign On).
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
@@ -101,9 +101,10 @@ Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexag
 ---
 #### 5. Definición de Colaboración entre Microservicios
 
-Se utiliza [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/).Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. ZeroMQ soporta varios modelos de transporte, incluyendo TCP, IPC y multicast, que facilita la configuración de la comunicación entre microservicios independientemente de su ubicación. Además, ZeroMQ proporciona una serie de características que son esenciales en un entorno de microservicios, como la tolerancia a fallos, la capacidad de manejar grandes volúmenes de tráfico y la posibilidad de establecer patrones de mensajería complejos, como solicitudes de respuesta, publicación-suscripción y push-pull. 
+Se utiliza [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/). Su uso en la comunicación entre microservicios es fundamental debido a su capacidad para proporcionar patrones de mensajería asincrónica, que permite a los microservicios interactuar sin necesidad de estar constantemente conectados. 
+ZeroMQ soporta varios modelos de transporte, incluyendo TCP, IPC y multicast, que facilita la configuración de la comunicación entre microservicios independientemente de su ubicación. Además, proporciona una serie de características que son esenciales en un entorno de microservicios, como la tolerancia a fallos, la capacidad de manejar grandes volúmenes de tráfico y la posibilidad de establecer patrones de mensajería complejos, como solicitudes de respuesta, publicación-suscripción y push-pull. 
 
-En la aplicación, se implementan patrones de mensajería REQ-REP, actualmente se utilizan 3 servidores y 3 clientes para llevar a cabo estas solicitudes.
+La aplicación, implementa patrones de mensajería REQ-REP, actualmente se utilizan 3 servidores y 3 clientes para llevar a cabo estas solicitudes.
 
 <br>
 <br>
