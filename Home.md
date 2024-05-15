@@ -13,8 +13,6 @@ ITA-Challenges es un software para estudiantes de retos de programación impulsa
 
 #### 1. Descomposición funcional
 
-Se han analizado las funciones y datos necesarios para el desarrollo del sistema. Una vez dividida la tarea principal en subtareas autónomas e independientes unas de otras, la interacción entre modulos es mínima por lo que el software es escalable.
-
 El aplicativo es capaz de:
 - Registrar usuarios
 - Mantener un repositorio de retos
@@ -82,8 +80,8 @@ Repository: Capa de adaptadores secundarios o de salida en la arquitectura hexag
 
 #### 4. Definición de los microservicios de ITA-Challenges
 - **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien otorgará la puntuación.
-- **User**: Permite comunicarse con la información de los usuarios registrados, tanto la sensible (nombres, correos y contraseñas) como la relacionada con los desafíos (favoritos, soluciones dadas, puntuaciones, status del desafío). También permite asignar desafíos favoritos y soluciones nuevas.
-- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa el patrón [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos en dichas conexiones. 
+- **User**: Permite asignar desafíos favoritos y soluciones nuevas.
+- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa Circuit Breaker Pattern [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
 - **Auth**: Recibe el token de autenticación desde la API Gateway y comunica si es o no válido. El resto de funcionalidades relacionadas con la autenticación se gestionan con un SSO (Single Sign On).
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
 - **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
