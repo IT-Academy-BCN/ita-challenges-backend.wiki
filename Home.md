@@ -63,9 +63,9 @@ Dos tipos de operaciones: comandos y consultas (queries).
      - **Resiliencia**: Si un servicio falla permite que el resto de servicios continuen operando sin interrupción. 
 
 
-#### 3. Arquitectura interna de los microservicios.
+#### 3. Arquitectura interna de los microservicios
 
-     - **Hexagonal**: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
+- **_Hexagonal_**: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
 
      - **Capa de Dominio**: Es la capa más interna, contiene la lógica de negocio y las entidades del dominio. Sin dependencias hacia el exterior.
 
