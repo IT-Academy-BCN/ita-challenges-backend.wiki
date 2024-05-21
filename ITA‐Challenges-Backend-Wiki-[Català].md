@@ -89,7 +89,7 @@ Dos tipus d’operacions: ordres i consultes (quèries).
  
 <br>
 <br>
- 
+
 #### 5. Definició de Col·laboració entre Microserveis
  
 Per tractar aquest punt clau, es va decidir utilitzar [ ZeroMQ ] (https://zguide.zeromq.org/docs/chapter1/)per la seva facilitat d’ús. El seu ús a la comunicació entre microserveis és fonamental degut a la seva capacitat per proporcionar patrons de missatgeria asincrònica, que permet als diferents microserveis interactuar sense necessitat d’estar constantment connectats. ZeroMQ permet diferents models de transport, incloent TCP, IPC i multicast, que facilita la configuració de la comunicació entre microserveis independentment de la seva ubicació. A més, proporciona una sèrie de característiques que son essencials en un entorn de microserveis, com la tolerància d’errors, la capacitat de dominar grans volums de tràfic i la possibilitat d’establir patrons de missatgeria complexos, com sol.licituds de resposta, publicació-subscripció i push-pull.
@@ -105,18 +105,15 @@ L’aplicació, implementa patrons de missatgeria REQ-REP, actualment s’utilit
  
 <br>
 <br>
- 
+
 ---
- 
 L’API conté els següents endpoints:
- 
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
- 
+
 Els esquemes JSON d’entrada i sortida es poden consultar a:
+
 * [auth.validate.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095550/auth.validate.in.txt)
- 
 * [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
- 
 * [challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/15090686/challenge.out.txt)
  
 * [challenges.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-frontend/files/15231908/challenges.out.txt)
