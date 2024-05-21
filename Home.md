@@ -17,10 +17,10 @@ A fin de implementar soporte técnico a los requerimientos funcionales, se sigui
 #### 1. Descomposición funcional
 
 El aplicativo debería ser capaz de:
-- Mantener un repositorio de retos con información que capacite al usuario para resolverlos
-- Permitir a usuarios/as registrar soluciones a dichos retos
-- Validar las soluciones aportadas
-- Registrar usuarios y facilitarle mecanismos de tracking de su progreso
+- Mantener un repositorio de retos con información que capacite al usuario para resolverlos.
+- Permitir a usuarios/as registrar soluciones a dichos retos.
+- Validar las soluciones aportadas.
+- Registrar usuarios y facilitarle mecanismos de tracking de su progreso.
 
 
 
@@ -32,6 +32,7 @@ El aplicativo debería ser capaz de:
 Es el componente de software independiente y desplegable por sí mismo que implementa alguna funcionalidad útil.
 
 - **_¿Qué tipo de operaciones ejecuta?_**
+
 Dos tipos de operaciones: comandos y consultas (queries).
   
 <br>
@@ -47,15 +48,15 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 - **_¿Qué arquitectura utilizar?_**
 
-     - Arquitectura de Microservicios (alto nivel): se divide el software en servicios específicos e independientes en sus funciones y tareas
+     - Arquitectura de Microservicios (alto nivel): se divide el software en servicios específicos e independientes en sus funciones y tareas.
   
-     - Arquitectura Hexagonal, implementada dentro de cada microservicio
+     - Arquitectura Hexagonal, implementada dentro de cada microservicio.
 
 - **_¿Por qué arquitectura de microservicios?_** Dado el escenario técnico del proyecto, se observan algunas ventajas importantes:
 
      - **Escalabilidad**: Cada microservicio puede escalar de forma independiente por lo que se optimizan los servicios. 
 
-     - **Desacoplamiento**: Se acelera el desarrollo, implementación y cambios de cada servicio de forma independiente 
+     - **Desacoplamiento**: Se acelera el desarrollo, implementación y cambios de cada servicio de forma independiente. 
 
      - **Diversidad tecnológica**: Permite que cada microservicio utilice tecnologias y herramientas distintas.
 
@@ -85,10 +86,10 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 - **Challenge**: Suministra la información relativa de los desafíos. El microservicio se comunicará con Score que es quien otorgará la puntuación.
 - **User**: Permite asignar desafíos favoritos y soluciones nuevas.
-- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
+- **Document**: Se usa para conectarse a la documentación de cada uno de los restantes microservicios. Implementa [_Circuit Breaker Pattern_].(https://microservices.io/patterns/reliability/circuit-breaker.html) para tolerancia a fallos. 
 - **Auth**: Recibe el token de autenticación desde la API Gateway y comunica si es o no válido. El resto de funcionalidades relacionadas con la autenticación se gestionan con un SSO (Single Sign On).
 - **Score**: Contiene el núcleo de la lógica de negocio del proyecto: compilar, ejecutar (en un entorno seguro) y asignar una puntuación a las soluciones presentadas por usuarios/as del aplicativo. 
-- **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html)
+- **API Gateway**: Proporciona un único punto de entrada para el cliente, redirigiendo cada petición al microservicio que se corresponda (véase http://microservices.io/patterns/apigateway.html).
 
 <br>
 <br>
@@ -121,7 +122,7 @@ La API contiene los siguientes endpoints:
 
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
 
-Los schemas JSON de entrada y salida se pueden consultar en:
+Los esquemas JSON de entrada y salida se pueden consultar en:
 * [auth.validate.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095550/auth.validate.in.txt)
 
 * [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
