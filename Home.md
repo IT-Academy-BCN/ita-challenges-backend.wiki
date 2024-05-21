@@ -20,7 +20,7 @@ El aplicativo debería ser capaz de:
 - Mantener un repositorio de retos con información que capacite al usuario para resolverlos
 - Permitir a usuarios/as registrar soluciones a dichos retos
 - Validar las soluciones aportadas
-- Registrar usuarios y facilitarle mecanimos de tracking de su progreso
+- Registrar usuarios y facilitarle mecanismos de tracking de su progreso
 
 
 
@@ -64,7 +64,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 #### 3. Arquitectura interna de los microservicios.
 
-- _**Hexagonal**_: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
+     - **Hexagonal**: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
 
      - **Capa de Dominio**: Es la capa más interna, contiene la lógica de negocio y las entidades del dominio. Sin dependencias hacia el exterior.
 
