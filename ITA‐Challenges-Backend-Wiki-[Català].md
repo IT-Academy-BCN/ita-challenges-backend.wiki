@@ -4,7 +4,7 @@
 ## Challenge Project
 
 ITA-Challenges es una API que subministra reptes de programació(Challenges) per a estudiants, assignant puntuació a les solucions lliurades i facilitant mecanismes de seguiment per a que l’usuari pugui comprovar la seva millora tècnica i avaluar els coneixements. ITA-Challenges està patrocinat i impulsat per la IT Academy i creat per desenvolupadors Java prèviament formats a l’entitat.
- 
+
 La documentació complerta de la API (en desenvolupament) està disponible a : http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html
 
 ---
@@ -56,17 +56,25 @@ Dos tipus d’operacions: ordres i consultes (quèries).
     - Resiliència: Si falla un servei permet que els altres continuïn operant sense interrupció.
  
 #### 3. Arquitectura interna dels microserveis
-    - Hexagonal: Divideix la lògica en tres capes principals: domini, aplicació i infraestructura.
+
+- Hexagonal: Divideix la lògica en tres capes principals: domini, aplicació i infraestructura.
+
     - Capa de Domini: És la capacitat més interna, inclou la lògica de neogoci i les entitats de domini. Sense dependència cao a l'exterior.
+
     - Capa d'Aplicaicó: Dirigeix el flux de l'aplicació i coordina l'ús de la capa de domini i la capa d'infraestructura.
+
     - Capa d'Infraestructura: És la capa més externa i s'encarrega de totes les operacions d'entrada i sortida (persistència de dades, comunicaió amb els altres sistemes , interfícies d'usuari, etc..).
 
 - **_Spring Boot i Arquitectura Hexagonal_**:
+
     - Controller: Capa d’adaptadors primaris o d’entrada a l’arquitectura hexagonal. Es gestionen les sol.licituds entrants i les passa a la capa de serveis per al seu processament.
+
     - Service: Capa d’aplicació a l’arquitectura hexagonal. S’encarrega de la lògica de negoci i coordina les operacions entre la capa d’entrada (Controller) i la capa de sortida (Repository).
+
     - Repository**: Capa d’adaptadors secundaris o de sortida a l’arquitectura hexagonal. Es responsabilitza de la persistència de dades i qualsevol operació de sortida del sistema.
 
 #### 4. Definició dels microserveis d’ITA-Challenges
+
 - **Challenge**: Subministra la informació relativa dels reptes. El microservei es comunicarà amb Score que es qui atorgarà la puntuació.
 - **User**: Permet assignar reptes predilectes i solucions noves.
 - **Document**: Es fa servir per conectar-se a la documentació de cadascun dels microserveis restants. Implementa [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html)per a la tolerància d’errors.
