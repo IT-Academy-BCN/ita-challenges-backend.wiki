@@ -1,7 +1,5 @@
 
 
-# ITA-Challenges Backend Wiki [English]
-
 ## Challenge Project
 
 ITA-Challenges is an API that provides programming challenges (Challenges) for students, scoring the solutions provided and providing tracking mechanisms so that the user can check their technical improvement and knowledge evaluation. ITA-Challenges is sponsored and powered by IT Academy, and created by Java developers previously trained at IT Academy.
