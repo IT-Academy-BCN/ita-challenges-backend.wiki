@@ -28,7 +28,7 @@ The application should be able to:
 
 It is the independent and deployable software component by itself that implements some useful functionality.
 
--**_What kind of operations does it perform?_**
+- **_What kind of operations does it perform?_**
  Two types of operations: commands and queries.
 <br>
 <br>
@@ -38,7 +38,6 @@ It is the independent and deployable software component by itself that implement
 
 <br>
 <br>
-
 
 - **_¿Which architecture to use?_**
 
