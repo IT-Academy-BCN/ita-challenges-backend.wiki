@@ -64,7 +64,8 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
 
 #### 3. Arquitectura interna de los microservicios
-     - **_Hexagonal_**: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
+
+- **_Hexagonal_**: divide la lógica interna en tres capas principales: dominio, aplicación e infraestructura.
 
      - **Capa de Dominio**: Es la capa más interna, contiene la lógica de negocio y las entidades del dominio. Sin dependencias hacia el exterior.
 
@@ -72,7 +73,7 @@ Dos tipos de operaciones: comandos y consultas (queries).
 
      - **Capa de Infraestructura**: Es la capa más externa y se encarga de todas las operaciones de entrada y salida (persistencia de datos, comunicación con otros sistemas, interfaz de usuario, etc).
 
-     - **_Spring Boot y Arquitectura Hexagonal_**: 
+- **_Spring Boot y Arquitectura Hexagonal_**: 
 
      - **Controller**: Capa de adaptadores primarios o de entrada en la arquitectura hexagonal. Se gestionan las solicitudes entrantes y las pasa a la capa de servicios para su procesamiento.
 
