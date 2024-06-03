@@ -98,7 +98,7 @@ The application implements REQ-REP messaging patterns, currently 3 servers and 3
 
 The API contains the following endpoints:
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/15533035/endpoints.xlsx)
 
 The input and output JSON schemas can be found at:
 
