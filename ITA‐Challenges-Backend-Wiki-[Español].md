@@ -118,7 +118,7 @@ La aplicación, implementa patrones de mensajería REQ-REP, actualmente se utili
 
 La API contiene los siguientes endpoints:
 
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/15533035/endpoints.xlsx)
 
 Los esquemas JSON de entrada y salida se pueden consultar en:
 * [auth.validate.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14095550/auth.validate.in.txt)
