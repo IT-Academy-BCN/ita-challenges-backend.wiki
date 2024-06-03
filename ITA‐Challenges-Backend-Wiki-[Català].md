@@ -107,7 +107,8 @@ L’aplicació, implementa patrons de missatgeria REQ-REP, actualment s’utilit
 
 ---
 L’API conté els següents endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14494146/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/15533035/endpoints.xlsx)
+
 
 Els esquemes JSON d’entrada i sortida es poden consultar a:
 
