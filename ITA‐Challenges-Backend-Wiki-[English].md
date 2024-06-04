@@ -126,7 +126,7 @@ The input and output JSON schemas can be found at:
 
 * [score.in.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13306191/score.in.txt)
 
-* [score.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13306190/score.out.txt)
+* [score.out.txt](https://github.com/user-attachments/files/15547060/score.out.txt)
 
 * [statistics.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13949150/statistics.user.out.txt)
 
