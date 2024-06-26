@@ -1,6 +1,7 @@
 The API contains the following endpoints:
 
-[endpoints.xlsx](https://github.com/user-attachments/files/15533088/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/15986533/endpoints.xlsx)
+
 
 The input and output JSON schemas can be found at:
 
@@ -39,3 +40,5 @@ The input and output JSON schemas can be found at:
 * [bookmarks.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14507284/bookmarks.out.txt)
 
 * [version.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14493903/version.out.txt)
+
+* [user.challenges.out.txt](https://github.com/user-attachments/files/15986554/user.challenges.out.txt)
