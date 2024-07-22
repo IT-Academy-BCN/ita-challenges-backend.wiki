@@ -1,6 +1,7 @@
 The API contains the following endpoints:
 
-[endpoints.xlsx](https://github.com/user-attachments/files/15986578/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/user-attachments/files/16330537/endpoints.xlsx)
+
 
 
 
