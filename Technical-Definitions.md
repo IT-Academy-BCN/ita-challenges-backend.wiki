@@ -50,3 +50,7 @@ The input and output JSON schemas can be found at:
 * [version.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/14493903/version.out.txt)
 
 * [user.challenges.out.txt](https://github.com/user-attachments/files/15986554/user.challenges.out.txt)
+
+* [user.statistic-list.out.txt](https://github.com/user-attachments/files/17555531/user.statistic-list.out.txt)
+
+* [user.statistics.out.txt](https://github.com/user-attachments/files/17555532/user.statistics.out.txt)
