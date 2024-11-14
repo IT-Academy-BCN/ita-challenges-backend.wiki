@@ -2,7 +2,7 @@
 
 ## ITA Challenges
 
-ITA-Challenges es una API que subministra reptes de programació(Challenges) per a estudiants, assignant puntuació a les solucions lliurades i facilitant mecanismes de seguiment per a que l’usuari pugui comprovar la seva millora tècnica i avaluar els coneixements. ITA-Challenges està patrocinat i impulsat per la IT Academy i creat per desenvolupadors Java prèviament formats a l’entitat.
+ITA-Challenges es una API que subministra reptes de programació (Challenges) per a estudiants, assignant puntuació a les solucions lliurades i facilitant mecanismes de seguiment per a que l’usuari pugui comprovar la seva millora tècnica i avaluar els coneixements. ITA-Challenges està patrocinat i impulsat per la IT Academy i creat per desenvolupadors Java prèviament formats a l’entitat.
 
 La documentació complerta de la API (en desenvolupament) està disponible a : http://dev.ita-challenges.eurecatacademy.org:9080/swagger-ui/index.html
 
