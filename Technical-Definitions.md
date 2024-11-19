@@ -51,6 +51,6 @@ The input and output JSON schemas can be found at:
 
 * [user.challenges.out.txt](https://github.com/user-attachments/files/15986554/user.challenges.out.txt)
 
-* [user.statistic-list.out.txt](https://github.com/user-attachments/files/17555531/user.statistic-list.out.txt)
+* [user.statistic-list.out.txt](https://github.com/user-attachments/files/17814698/user.statistic-list.out.txt)
 
 * [user.statistics.out.txt](https://github.com/user-attachments/files/17555532/user.statistics.out.txt)
