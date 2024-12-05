@@ -38,7 +38,7 @@ The input and output JSON schemas can be found at:
 
 * [score.out.txt](https://github.com/user-attachments/files/15547060/score.out.txt)
 
-* [user.score.out.txt](https://github.com/user-attachments/files/16374490/user.score.out.txt)
+* [user.score.out.txt](https://github.com/user-attachments/files/18021565/user.score.out.txt)
 
 * [statistics.user.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13949150/statistics.user.out.txt)
 
