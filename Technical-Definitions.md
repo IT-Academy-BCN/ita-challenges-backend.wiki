@@ -16,6 +16,8 @@ The input and output JSON schemas can be found at:
 
 * [challenge.test.params.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/13296008/challenge.test.params.out.txt)
 
+* [challenge.test.params.out.txt](https://github.com/user-attachments/files/18038503/challenge.test.params.out.txt)
+
 * [challenge.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-backend/files/15090686/challenge.out.txt)
 
 * [challenges.out.txt](https://github.com/IT-Academy-BCN/ita-challenges-frontend/files/15231908/challenges.out.txt)
