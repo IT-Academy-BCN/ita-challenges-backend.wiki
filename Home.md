@@ -74,19 +74,12 @@ Dos tipus d’operacions: ordres i consultes (quèries).
 
 #### 4. Definició dels microserveis d’ITA-Challenges
 
-- **Challenge**: Subministra la informació relativa dels reptes. El microservei es comunicarà amb Score que es qui atorgarà la puntuació.
+- **Challenge**: Subministra la informació relativa dels reptes.
 - **User**: Gestiona usuaris.
 - **Document**: Es fa servir per conectar-se a la documentació de cadascun dels microserveis restants. Implementa [_Circuit Breaker Pattern_](https://microservices.io/patterns/reliability/circuit-breaker.html) per a la tolerància d’errors.
-- **Auth**: Rep el token d’autenticació desde l’API Gateway i comunica si és vàlid o no. La resta de funcionalitats relacionades amb l’autenticitat es gestionen amb un SSO (Single Sign On).
+- **Auth**: Rep el token d’autenticació desde l’API Gateway i comunica si és vàlid o no.
 - **API Gateway**: Proporciona un únic punt d’entrada per al client, redirigint cada petició al microservei que correspongui (consulteu http://microservices.io/patterns/apigateway.html).
  
-<br>
-<br>
-
-![DiagramaBackend drawio (1)](https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/7c43bd14-3d79-487d-a7d0-40f0702be80d)
-
-<br>
-<br>
 
 #### 5. Definició de Col·laboració entre Microserveis
 
