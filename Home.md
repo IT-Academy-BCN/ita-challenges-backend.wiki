@@ -33,9 +33,6 @@ Dos tipus d’operacions: ordres i consultes (quèries).
 <br>
 <br>
  
-<p align="center">
-  <img src="https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/144270858/b6b1f5ad-161f-4c95-a5fb-1ba46df30c2f">
-</p>
  
 <br>
 <br>
