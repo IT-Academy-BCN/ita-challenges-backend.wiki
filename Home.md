@@ -29,14 +29,6 @@ Es el component de software independent i desplegable per si mateix que implemen
 - **_¿Quin tipus d’operacions executa?_**
 
 Dos tipus d’operacions: ordres i consultes (quèries).
- 
-<br>
-<br>
- 
- 
-<br>
-<br>
-
 
 - **_¿Quina arquitectura utilitzar?_**
     
@@ -84,14 +76,4 @@ Per tractar aquest punt clau, es va decidir utilitzar [_ZeroMQ_](https://zguide.
  
 L’aplicació, implementa patrons de missatgeria REQ-REP, actualment s’utilitzen 3 servidors i 3 clients per dur a terme aquestes sol.licituds.
  
-<br>
-<br>
- 
-<p align="center">
-  <img src="https://github.com/IT-Academy-BCN/ita-challenges-backend/assets/132256963/de44def7-de39-4960-9500-68fbded3dd2f">
-</p>
- 
-<br>
-<br>
-
 ---
