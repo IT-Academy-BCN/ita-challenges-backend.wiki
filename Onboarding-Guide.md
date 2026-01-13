@@ -3,7 +3,7 @@
 
 To begin with the onboarding, We have prepared some information and tasks for you to follow.
 
-### 📑 Index
+## 📑 Index
 
 1. 🎯 Onboarding Objective
 2. 🧩 Connect and Meet the Team
@@ -15,7 +15,7 @@ To begin with the onboarding, We have prepared some information and tasks for yo
 
 * * *
 
-### 1\. 🎯 Onboarding Objective
+## 1\. 🎯 Onboarding Objective
 
 This initial phase is essential to get settled into the project, understand both its technical and organizational structure, and start collaborating as a team.
 
@@ -37,7 +37,7 @@ You'll be assigned a mentor (a peer in their second sprint) to support you durin
 
 * * *
 
-### 2\. 🧩 Connect and Meet the Team
+## 2\. 🧩 Connect and Meet the Team
 
 👋 **Introduce yourself on Discord**
 
@@ -74,9 +74,9 @@ You'll be assessed on a set of criteria during each sprint:
 
 * * *
 
-### 3\. 💻 Set Up Your Environment
+## 3\. 💻 Set Up Your Environment
 
-#### 👨‍💻 If you're working on Java Backend:
+### 👨‍💻 If you're working on Java Backend:
 
 1. Clone the backend repo: [https://github.com/IT-Academy-BCN/ita-challenges-backend](https://github.com/IT-Academy-BCN/ita-challenges-backend)  _(Need access? Ping your mentor)_
 2. Install and configure SonarQube locally: [https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-config-guide](https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-config-guide)
@@ -89,7 +89,7 @@ Skim through to understand the structure, technologies, and dependencies.
 * You can use Postman to interact directly with microservices.
 * If your sprint tasks require APISIX, refer to the guide:  [https://tree.taiga.io/project/luisvi-ita-challenges/wiki/apisix-guide](https://tree.taiga.io/project/luisvi-ita-challenges/wiki/apisix-guide)
 
-#### 🎨 If you're working on Angular Frontend:
+### 🎨 If you're working on Angular Frontend:
 
 1. Clone the frontend repo: [https://github.com/IT-Academy-BCN/ita-challenges-frontend](https://github.com/IT-Academy-BCN/ita-challenges-frontend) _(Need access? Ping your mentor)_
 2. Install and configure SonarQube locally:  [https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-guide-for-visual-studio-code](https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-guide-for-visual-studio-code)
@@ -105,7 +105,7 @@ Skim through to understand the structure, technologies, and dependencies.
 
 * * *
 
-### 4\. 🌱 Create Your First Taiga Task, Branch & PR
+## 4\. 🌱 Create Your First Taiga Task, Branch & PR
 
 During your onboarding, you'll make your first contribution to the project — this helps you practice the real workflow used in the sprints.
 
@@ -129,7 +129,7 @@ During your onboarding, you'll make your first contribution to the project — t
 
 * * *
 
-### 5\. 🧭 Get Familiar with Taiga
+## 5\. 🧭 Get Familiar with Taiga
 
 Once your environment is ready and you’ve created your first PR, take time to explore how the team works in Taiga.
 
@@ -152,7 +152,7 @@ Understand how user stories are documented, broken into smaller tasks, and trans
 
 * * *
 
-### 6\. 📚 Useful Resources
+## 6\. 📚 Useful Resources
 
 🖥️ **Development App**       
 
@@ -186,9 +186,9 @@ Understand how user stories are documented, broken into smaller tasks, and trans
 
 * * *
 
-### 7.📚 **Wiki Documentation (Taiga)**     
+## 7.📚 **Wiki Documentation (Taiga)**     
 
-#### **Global Documentation**
+### **Global Documentation**
 
 _🚨 **Required reading**_
 
@@ -237,7 +237,7 @@ Diagrams and backend logic for login, logout, and switching user roles.
 
 * * *
 
-#### **Backend Documentation**
+### **Backend Documentation**
 
 **SonarQube config guide:** Required in the "Set Up Your Environment" paragraph                             
 [https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-config-guide](https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-config-guide)
@@ -267,7 +267,7 @@ _**🚨 Optional reading. Nexts materials are optional and intended for those wh
 
 * * *
 
-#### **Frontend Documentation**
+### **Frontend Documentation**
 
 * **Sonarqube guide for Visual Studio Code** : Required in the "Set Up Your Environment" paragraph    
 [https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-guide-for-visual-studio-code](https://tree.taiga.io/project/luisvi-ita-challenges/wiki/sonarqube-guide-for-visual-studio-code)
