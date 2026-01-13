@@ -1,6 +1,6 @@
 
 
-## ITA Challenges
+## Description
 
 ITA-Challenges es una API que subministra reptes de programació (Challenges) per a estudiants. ITA-Challenges està patrocinat i impulsat per la IT Academy i creat per desenvolupadors Java prèviament formats a l’entitat.
 
@@ -8,16 +8,16 @@ La documentació complerta de la API (en desenvolupament) està disponible a: ht
 
 ---
  
-### Estructura del projecte
+## Estructura del projecte
 
 A fi d’implementar suport tècnic als requeriments funcionals, es van seguir els següents passos:
  
-#### 1. Descomposició funcional
+### 1. Descomposició funcional
 
 L’aplicatiu ha de ser capaç de :
 - Mantenir un repositori de reptes amb informació que capaciti a l’usuari per a resoldre’ls.
  
-#### 2. Definició de serveis necessaris
+### 2. Definició de serveis necessaris
 
 - **_¿Què és un servei?_**
 
@@ -40,7 +40,7 @@ Dos tipus d’operacions: ordres i consultes (quèries).
     - Diversitat tecnològica: Permet que cada micorservei faci servir tecnologies i eines diferents.
     - Resiliència: Si falla un servei permet que els altres continuïn operant sense interrupció.
  
-#### 3. Arquitectura interna dels microserveis
+### 3. Arquitectura interna dels microserveis
 
 - Hexagonal: Divideix la lògica en tres capes principals: domini, aplicació i infraestructura.
 
@@ -58,7 +58,7 @@ Dos tipus d’operacions: ordres i consultes (quèries).
 
     - Repository**: Capa d’adaptadors secundaris o de sortida a l’arquitectura hexagonal. Es responsabilitza de la persistència de dades i qualsevol operació de sortida del sistema.
 
-#### 4. Definició dels microserveis d’ITA-Challenges
+### 4. Definició dels microserveis d’ITA-Challenges
 
 - **Challenge**: Subministra la informació relativa dels reptes.
 - **User**: Gestiona usuaris.
@@ -67,7 +67,7 @@ Dos tipus d’operacions: ordres i consultes (quèries).
 - **API Gateway**: Proporciona un únic punt d’entrada per al client, redirigint cada petició al microservei que correspongui (consulteu http://microservices.io/patterns/apigateway.html).
  
 
-#### 5. Definició de Col·laboració entre Microserveis
+### 5. Definició de Col·laboració entre Microserveis
 
 Per tractar aquest punt clau, es va decidir utilitzar [_ZeroMQ_](https://zguide.zeromq.org/docs/chapter1/) per la seva facilitat d’ús. El seu ús a la comunicació entre microserveis és fonamental degut a la seva capacitat per proporcionar patrons de missatgeria asincrònica, que permet als diferents microserveis interactuar sense necessitat d’estar constantment connectats. ZeroMQ permet diferents models de transport, incloent TCP, IPC i multicast, que facilita la configuració de la comunicació entre microserveis independentment de la seva ubicació. A més, proporciona una sèrie de característiques que son essencials en un entorn de microserveis, com la tolerància d’errors, la capacitat de dominar grans volums de tràfic i la possibilitat d’establir patrons de missatgeria complexos, com sol.licituds de resposta, publicació-subscripció i push-pull.
  
